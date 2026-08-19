@@ -21,7 +21,7 @@ Gehe auf die [Releases-Seite](../../releases/latest) dieses Repositories, um die
 
 - **Windows**: Lade die `CosplayShootingPlanner-Windows.zip` herunter, entpacke sie und starte die `.exe` Datei. Es ist keine Installation nötig.
 - **Android**: Lade die `CosplayShootingPlanner-Android.apk` herunter und installiere sie auf deinem Smartphone.
-- **Web**: Probiere die App direkt im Browser aus: [Link zur GitHub Page einfügen]
+- **Web**: Probiere die App direkt im Browser aus: https://cosplayfotografie.github.io/cosplay-kanban-photoshooting-planner/
 
 ## 🛠️ Für Entwickler
 
