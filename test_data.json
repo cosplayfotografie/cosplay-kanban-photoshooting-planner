@@ -1,0 +1,126 @@
+{
+  "columns": [
+    {
+      "id": "col-1",
+      "title": "Ideen",
+      "order": 0,
+      "isGoogleSyncEnabled": false,
+      "showOnDashboard": true,
+      "colorValue": 4280391411
+    },
+    {
+      "id": "col-2",
+      "title": "Geplant",
+      "order": 1,
+      "isGoogleSyncEnabled": true,
+      "showOnDashboard": true,
+      "colorValue": 4282339765
+    },
+    {
+      "id": "col-3",
+      "title": "Bearbeitung",
+      "order": 2,
+      "isGoogleSyncEnabled": false,
+      "showOnDashboard": true,
+      "colorValue": 4294937748
+    },
+    {
+      "id": "col-4",
+      "title": "Abgeschlossen",
+      "order": 3,
+      "isGoogleSyncEnabled": false,
+      "showOnDashboard": false,
+      "colorValue": 4283215696
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc-1",
+      "name": "Japanischer Garten",
+      "address": "Parkstraße 1, Düsseldorf",
+      "notes": "Erlaubnis vorher einholen! Viel Sonne am Nachmittag.",
+      "mapsLink": "https://maps.google.com/?q=Japanischer+Garten+Dusseldorf"
+    },
+    {
+      "id": "loc-2",
+      "name": "Landschaftspark Duisburg",
+      "address": "Emscherstraße 71, Duisburg",
+      "notes": "Perfekt für Cyberpunk & Industrial.",
+      "mapsLink": ""
+    }
+  ],
+  "photoshoots": [
+    {
+      "id": "shoot-1",
+      "title": "Cyberpunk Edgerunners",
+      "modelName": "Anna",
+      "characterName": "Lucy",
+      "fandom": "Cyberpunk",
+      "shootingType": "TFP",
+      "columnId": "col-2",
+      "locationId": "loc-2",
+      "date": "2026-09-15T14:00:00.000"
+    },
+    {
+      "id": "shoot-2",
+      "title": "Genshin Impact Herbst",
+      "modelName": "Max",
+      "characterName": "Zhongli",
+      "fandom": "Genshin Impact",
+      "shootingType": "Bezahlt",
+      "columnId": "col-2",
+      "locationId": "loc-1",
+      "date": "2026-08-30T10:00:00.000"
+    },
+    {
+      "id": "shoot-3",
+      "title": "Nier Automata Wald",
+      "modelName": "Sarah",
+      "characterName": "2B",
+      "fandom": "Nier Automata",
+      "columnId": "col-1"
+    },
+    {
+      "id": "shoot-4",
+      "title": "Demon Slayer Studio",
+      "modelName": "Leo",
+      "characterName": "Tanjiro",
+      "columnId": "col-3",
+      "date": "2026-08-10T11:00:00.000"
+    },
+    {
+      "id": "shoot-5",
+      "title": "Arcane Jinx",
+      "modelName": "Julia",
+      "characterName": "Jinx",
+      "columnId": "col-2",
+      "date": "2026-10-05T15:30:00.000"
+    }
+  ],
+  "conventions": [
+    {
+      "id": "conv-1",
+      "name": "Connichi",
+      "location": "Wiesbaden",
+      "startDate": "2026-09-04T00:00:00.000",
+      "endDate": "2026-09-06T00:00:00.000",
+      "notes": "Hotel ist gebucht, Tickets vorhanden."
+    },
+    {
+      "id": "conv-2",
+      "name": "DoKomi",
+      "location": "Düsseldorf",
+      "startDate": "2027-06-25T00:00:00.000",
+      "endDate": "2027-06-27T00:00:00.000",
+      "notes": "Haupt-Convention für viele Shootings."
+    },
+    {
+      "id": "conv-3",
+      "name": "Animagic",
+      "location": "Mannheim",
+      "startDate": "2026-08-01T00:00:00.000",
+      "endDate": "2026-08-03T00:00:00.000"
+    }
+  ],
+  "tasks": []
+}
